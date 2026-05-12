@@ -20,6 +20,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import edu.msudenver.cs3013.pokedex.data.PokemonListItem
 
+// Composable function for the list of Pokémon
 @Composable
 fun PokemonListScreen(
     viewModel: PokemonViewModel,
@@ -34,7 +35,7 @@ fun PokemonListScreen(
             .padding(16.dp)
     ) {
         Text(
-            text = "Pokédex",
+            text = "Pokedex",
             style = MaterialTheme.typography.headlineLarge,
             modifier = Modifier.padding(bottom = 16.dp)
         )

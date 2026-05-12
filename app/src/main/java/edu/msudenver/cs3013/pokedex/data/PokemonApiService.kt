@@ -1,7 +1,6 @@
 package edu.msudenver.cs3013.pokedex.data
 
 // Here we will create the API Service satisfying the Ktor REST API project requirement
-
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.android.Android
